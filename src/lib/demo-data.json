@@ -1,0 +1,1044 @@
+{
+  "restaurants": [
+    {
+      "id": "a1000000-0000-4000-8000-000000000001",
+      "name": "Trattoria Lucia",
+      "cuisine": "Italian",
+      "description": "Wood-fired pizza, fresh pasta and a sunny terrace by the river.",
+      "address": "Breg 12, Ljubljana",
+      "phone": "+386 1 234 5678",
+      "image_url": null,
+      "accent_color": "#C2410C",
+      "timezone": "Europe/Ljubljana",
+      "open_time": "12:00",
+      "close_time": "23:00",
+      "closed_weekdays": [
+        1
+      ],
+      "slot_minutes": 30,
+      "booking_minutes": 120,
+      "max_days_ahead": 30,
+      "floor_width": 1000,
+      "floor_height": 700,
+      "floor_decor": [
+        {
+          "type": "kitchen",
+          "label": "Kitchen",
+          "x": 760,
+          "y": 0,
+          "w": 240,
+          "h": 170
+        },
+        {
+          "type": "bar",
+          "label": "Bar",
+          "x": 860,
+          "y": 200,
+          "w": 140,
+          "h": 330
+        },
+        {
+          "type": "window",
+          "label": "Windows",
+          "x": 0,
+          "y": 0,
+          "w": 18,
+          "h": 700
+        },
+        {
+          "type": "entrance",
+          "label": "Entrance",
+          "x": 420,
+          "y": 670,
+          "w": 160,
+          "h": 30
+        },
+        {
+          "type": "terrace",
+          "label": "Terrace",
+          "x": 30,
+          "y": 470,
+          "w": 380,
+          "h": 200
+        }
+      ],
+      "is_active": true
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000029",
+      "name": "Konoba Mira",
+      "cuisine": "Balkan grill",
+      "description": "Charcoal grill, homemade bread and big tables for big groups.",
+      "address": "Trubarjeva 40, Ljubljana",
+      "phone": "+386 1 765 4321",
+      "image_url": null,
+      "accent_color": "#15803D",
+      "timezone": "Europe/Ljubljana",
+      "open_time": "11:00",
+      "close_time": "23:30",
+      "closed_weekdays": [],
+      "slot_minutes": 30,
+      "booking_minutes": 120,
+      "max_days_ahead": 30,
+      "floor_width": 1000,
+      "floor_height": 700,
+      "floor_decor": [
+        {
+          "type": "kitchen",
+          "label": "Grill",
+          "x": 0,
+          "y": 0,
+          "w": 260,
+          "h": 150
+        },
+        {
+          "type": "bar",
+          "label": "Bar",
+          "x": 300,
+          "y": 0,
+          "w": 300,
+          "h": 80
+        },
+        {
+          "type": "entrance",
+          "label": "Entrance",
+          "x": 980,
+          "y": 280,
+          "w": 20,
+          "h": 160
+        },
+        {
+          "type": "stage",
+          "label": "Live music",
+          "x": 760,
+          "y": 0,
+          "w": 240,
+          "h": 120
+        }
+      ],
+      "is_active": true
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000052",
+      "name": "Sakura Garden",
+      "cuisine": "Japanese",
+      "description": "Sushi counter, ramen and a quiet tatami room.",
+      "address": "Slovenska 5, Ljubljana",
+      "phone": "+386 1 555 0100",
+      "image_url": null,
+      "accent_color": "#BE123C",
+      "timezone": "Europe/Ljubljana",
+      "open_time": "17:00",
+      "close_time": "23:00",
+      "closed_weekdays": [
+        0
+      ],
+      "slot_minutes": 30,
+      "booking_minutes": 120,
+      "max_days_ahead": 30,
+      "floor_width": 1000,
+      "floor_height": 700,
+      "floor_decor": [
+        {
+          "type": "bar",
+          "label": "Sushi counter",
+          "x": 220,
+          "y": 0,
+          "w": 560,
+          "h": 90
+        },
+        {
+          "type": "kitchen",
+          "label": "Kitchen",
+          "x": 820,
+          "y": 0,
+          "w": 180,
+          "h": 200
+        },
+        {
+          "type": "garden",
+          "label": "Zen garden",
+          "x": 0,
+          "y": 0,
+          "w": 180,
+          "h": 300
+        },
+        {
+          "type": "entrance",
+          "label": "Entrance",
+          "x": 0,
+          "y": 600,
+          "w": 20,
+          "h": 100
+        }
+      ],
+      "is_active": true
+    }
+  ],
+  "tables": [
+    {
+      "id": "b2000000-0000-4000-8000-000000000002",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "W1",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Window",
+      "x": 60,
+      "y": 40,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000003",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "W2",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Window",
+      "x": 60,
+      "y": 170,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000004",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "W3",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Window",
+      "x": 50,
+      "y": 300,
+      "w": 120,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000005",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "M1",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Main room",
+      "x": 260,
+      "y": 60,
+      "w": 130,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000006",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "M2",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Main room",
+      "x": 460,
+      "y": 60,
+      "w": 130,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000007",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "M3",
+      "seats": 6,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Main room",
+      "x": 260,
+      "y": 250,
+      "w": 200,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000008",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "M4",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Main room",
+      "x": 540,
+      "y": 260,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000009",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "B1",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Bar",
+      "x": 700,
+      "y": 250,
+      "w": 80,
+      "h": 80,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000010",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "B2",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Bar",
+      "x": 700,
+      "y": 400,
+      "w": 80,
+      "h": 80,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000011",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "T1",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Terrace",
+      "x": 70,
+      "y": 510,
+      "w": 120,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000012",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "T2",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Terrace",
+      "x": 250,
+      "y": 510,
+      "w": 120,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000013",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "label": "L1",
+      "seats": 8,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Main room",
+      "x": 470,
+      "y": 450,
+      "w": 260,
+      "h": 130,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000030",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "1",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Hall",
+      "x": 60,
+      "y": 220,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000031",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "2",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Hall",
+      "x": 60,
+      "y": 380,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000032",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "3",
+      "seats": 6,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Hall",
+      "x": 280,
+      "y": 180,
+      "w": 200,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000033",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "4",
+      "seats": 6,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Hall",
+      "x": 280,
+      "y": 360,
+      "w": 200,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000034",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "5",
+      "seats": 10,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Hall",
+      "x": 560,
+      "y": 200,
+      "w": 300,
+      "h": 130,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000035",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "6",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Corner",
+      "x": 600,
+      "y": 420,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000036",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "7",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Corner",
+      "x": 740,
+      "y": 420,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000037",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "8",
+      "seats": 8,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Garden",
+      "x": 80,
+      "y": 560,
+      "w": 300,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000038",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "9",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Garden",
+      "x": 470,
+      "y": 560,
+      "w": 120,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000039",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "label": "10",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Garden",
+      "x": 660,
+      "y": 560,
+      "w": 120,
+      "h": 120,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000053",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "C1",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Counter",
+      "x": 240,
+      "y": 120,
+      "w": 120,
+      "h": 70,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000054",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "C2",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Counter",
+      "x": 400,
+      "y": 120,
+      "w": 120,
+      "h": 70,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000055",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "C3",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Counter",
+      "x": 560,
+      "y": 120,
+      "w": 120,
+      "h": 70,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000056",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "A1",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Dining",
+      "x": 240,
+      "y": 280,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000057",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "A2",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Dining",
+      "x": 440,
+      "y": 280,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000058",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "A3",
+      "seats": 2,
+      "min_party": 1,
+      "shape": "round",
+      "area": "Dining",
+      "x": 650,
+      "y": 290,
+      "w": 90,
+      "h": 90,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000059",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "Tatami",
+      "seats": 8,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Tatami room",
+      "x": 600,
+      "y": 470,
+      "w": 340,
+      "h": 190,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000060",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "A4",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Dining",
+      "x": 240,
+      "y": 470,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000061",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "label": "A5",
+      "seats": 4,
+      "min_party": 1,
+      "shape": "rect",
+      "area": "Dining",
+      "x": 420,
+      "y": 470,
+      "w": 140,
+      "h": 110,
+      "is_active": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "c3000000-0000-4000-8000-000000000014",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "name": "Antipasti",
+      "position": 0
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000018",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "name": "Pizza",
+      "position": 1
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000022",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "name": "Pasta",
+      "position": 2
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000026",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "name": "Dolci",
+      "position": 3
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000040",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "name": "Starters",
+      "position": 0
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000044",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "name": "Grill",
+      "position": 1
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000049",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "name": "Desserts",
+      "position": 2
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000062",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "name": "Sushi",
+      "position": 0
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000066",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "name": "Ramen",
+      "position": 1
+    },
+    {
+      "id": "c3000000-0000-4000-8000-000000000070",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "name": "Sweets",
+      "position": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "d4000000-0000-4000-8000-000000000015",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000014",
+      "name": "Bruschetta al pomodoro",
+      "description": "Grilled bread, tomato, garlic, basil",
+      "price": 7.5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000016",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000014",
+      "name": "Burrata",
+      "description": "Creamy burrata, cherry tomatoes, pesto",
+      "price": 12,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000017",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000014",
+      "name": "Vitello tonnato",
+      "description": "Thin veal, tuna-caper sauce",
+      "price": 13.5,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000019",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000018",
+      "name": "Margherita",
+      "description": "San Marzano tomato, fior di latte, basil",
+      "price": 10,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000020",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000018",
+      "name": "Diavola",
+      "description": "Spicy salami, chilli oil, mozzarella",
+      "price": 13,
+      "currency": "EUR",
+      "tags": [
+        "spicy"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000021",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000018",
+      "name": "Tartufo",
+      "description": "Truffle cream, mushrooms, mozzarella",
+      "price": 16,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000023",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000022",
+      "name": "Tagliatelle al ragù",
+      "description": "Slow-cooked beef & pork ragù",
+      "price": 14,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000024",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000022",
+      "name": "Cacio e pepe",
+      "description": "Tonnarelli, pecorino, black pepper",
+      "price": 12.5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000025",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000022",
+      "name": "Linguine allo scoglio",
+      "description": "Mussels, clams, prawns, cherry tomato",
+      "price": 19,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000027",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000026",
+      "name": "Tiramisù",
+      "description": "Mascarpone, espresso, cocoa",
+      "price": 7,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000028",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000001",
+      "category_id": "c3000000-0000-4000-8000-000000000026",
+      "name": "Panna cotta",
+      "description": "Vanilla, forest berries",
+      "price": 6.5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000041",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000040",
+      "name": "Ajvar & lepinja",
+      "description": "Roasted pepper spread with homemade bread",
+      "price": 5.5,
+      "currency": "EUR",
+      "tags": [
+        "vegan"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000042",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000040",
+      "name": "Kajmak",
+      "description": "Young cream cheese",
+      "price": 5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000043",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000040",
+      "name": "Šopska salad",
+      "description": "Tomato, cucumber, pepper, white cheese",
+      "price": 6.5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000045",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000044",
+      "name": "Ćevapi (10 pcs)",
+      "description": "With onion, kajmak and lepinja",
+      "price": 13,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000046",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000044",
+      "name": "Pljeskavica",
+      "description": "Stuffed with cheese and ham",
+      "price": 14.5,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000047",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000044",
+      "name": "Mixed grill for two",
+      "description": "Ćevapi, pljeskavica, sausages, chicken, pork neck",
+      "price": 34,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000048",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000044",
+      "name": "Grilled vegetables",
+      "description": "Seasonal vegetables, olive oil, garlic",
+      "price": 10,
+      "currency": "EUR",
+      "tags": [
+        "vegan",
+        "gluten-free"
+      ],
+      "is_available": true,
+      "position": 3
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000050",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000049",
+      "name": "Baklava",
+      "description": "Walnuts, honey syrup",
+      "price": 5,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000051",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000029",
+      "category_id": "c3000000-0000-4000-8000-000000000049",
+      "name": "Palačinke",
+      "description": "Crêpes with walnut & chocolate",
+      "price": 6,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000063",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000062",
+      "name": "Salmon nigiri (2 pcs)",
+      "description": "",
+      "price": 6,
+      "currency": "EUR",
+      "tags": [
+        "gluten-free"
+      ],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000064",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000062",
+      "name": "Dragon roll",
+      "description": "Eel, avocado, cucumber, tare",
+      "price": 14,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000065",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000062",
+      "name": "Veggie maki",
+      "description": "Cucumber, avocado, pickled radish",
+      "price": 8,
+      "currency": "EUR",
+      "tags": [
+        "vegan"
+      ],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000067",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000066",
+      "name": "Tonkotsu",
+      "description": "Pork broth, chashu, egg, nori",
+      "price": 15,
+      "currency": "EUR",
+      "tags": [],
+      "is_available": true,
+      "position": 0
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000068",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000066",
+      "name": "Spicy miso",
+      "description": "Miso broth, minced pork, chilli",
+      "price": 15,
+      "currency": "EUR",
+      "tags": [
+        "spicy"
+      ],
+      "is_available": true,
+      "position": 1
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000069",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000066",
+      "name": "Shiitake shoyu",
+      "description": "Mushroom broth, tofu, greens",
+      "price": 14,
+      "currency": "EUR",
+      "tags": [
+        "vegan"
+      ],
+      "is_available": true,
+      "position": 2
+    },
+    {
+      "id": "d4000000-0000-4000-8000-000000000071",
+      "restaurant_id": "a1000000-0000-4000-8000-000000000052",
+      "category_id": "c3000000-0000-4000-8000-000000000070",
+      "name": "Mochi trio",
+      "description": "Matcha, black sesame, yuzu",
+      "price": 7,
+      "currency": "EUR",
+      "tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "is_available": true,
+      "position": 0
+    }
+  ]
+}

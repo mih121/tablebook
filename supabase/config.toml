@@ -1,0 +1,16 @@
+# Minimal Supabase CLI config. `supabase init` would create a fuller file; these are the parts TableBook needs.
+project_id = "tablebook"
+
+[auth]
+# Guests book without creating an account (anonymous sign-in, kept on the device).
+enable_anonymous_sign_ins = true
+
+[functions.create-reservation]
+verify_jwt = true
+
+[functions.guest-action]
+verify_jwt = true
+
+# Opened from the restaurant's email; authorised by the secret token in the link.
+[functions.restaurant-action]
+verify_jwt = false
